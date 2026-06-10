@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Signup</title>
+<link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <a href="index.html" class="home-btn">
+    ← Go to Home
+</a>
+
+<div class="auth-box">
+
+<h2>Create Account</h2>
+
+<form id="signupForm">
+
+<input type="text" id="username"
+placeholder="Username"
+pattern="[A-Za-z]+"
+required>
+
+<input type="email"
+id="email"
+placeholder="Email"
+required>
+
+<select id="role" required>
+    <option value="">Select Role</option>
+    <option value="user">User</option>
+    <option value="admin">Admin</option>
+</select>
+
+<input type="password"
+id="password"
+placeholder="Password"
+required>
+
+
+<input type="confirm-password"
+id="confirm-password"
+placeholder="Confirm Password"
+required>
+
+
+
+<label>
+<input type="checkbox" required>
+ Accept Terms & Conditions
+</label>
+
+<button>Create Account</button>
+
+<p>
+Already have account?
+<a href="login.html">Login</a>
+</p>
+
+</form>
+
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>

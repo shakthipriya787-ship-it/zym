@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Dashboard</title>
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>User Panel</h2>
+
+<ul>
+<li>Dashboard</li>
+<li>My Membership</li>
+<li>Workout Plan</li>
+<li>Diet Plan</li>
+<li>Profile</li>
+</ul>
+</div>
+
+<div class="content">
+<h1 id="welcomeUser">Welcome User</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>Membership</h2>
+<p>Active</p>
+</div>
+
+<div class="card">
+<h2>Workout</h2>
+<p>Today's Schedule</p>
+</div>
+
+<div class="card">
+<h2>Calories</h2>
+<p>2400 kcal</p>
+</div>
+
+</div>
+</div>
+<button class="logout-btn" onclick="logout()">
+    <i class="fas fa-sign-out-alt"></i> Logout
+</button>
+
+<script>
+function logout(){
+
+    localStorage.removeItem("loggedInUser");
+    localStorage.removeItem("role");
+
+    window.location.href = "login.html";
+}
+</script>
+</body>
+</html>
